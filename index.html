@@ -151,6 +151,31 @@ h3 {
   object-fit: contain;
 }
 
+.king-card {
+  border: 1px solid #9a6dcb;
+  background:
+    radial-gradient(circle at top, #55316d55, transparent 65%),
+    #151021;
+  box-shadow: 0 0 25px #8c4ac533;
+}
+
+.king-symbol {
+  text-align: center;
+  font-size: 76px;
+  padding: 18px;
+  color: #d7b5ff;
+  text-shadow: 0 0 25px #a45cff;
+}
+
+.king-warning {
+  padding: 14px;
+  margin-top: 15px;
+  border-left: 3px solid #b45bdb;
+  background: #351d40;
+  color: #e9caff;
+  border-radius: 5px;
+}
+
 .signal {
   padding: 20px;
   border: 1px dashed #8060a5;
@@ -201,11 +226,13 @@ footer {
 <section id="about">
   <span class="tag">MULTIVERSE ARCHIVE</span>
   <h2>Добро пожаловать в архив</h2>
+
   <p class="data">
     MULTIVERSE MAV — база данных собственной вселенной,
     в которой существуют необычные существа, загадочные
     места и неизвестные явления.
   </p>
+
   <p class="subtitle">
     Не все материалы архива доступны для просмотра.
   </p>
@@ -222,8 +249,7 @@ footer {
       <h3>Мультиматерия</h3>
 
       <div class="creature">
-        <img src="multimateria.png.png"
-             alt="Мультиматерия">
+        <img src="multimateria.png.png" alt="Мультиматерия">
       </div>
 
       <p class="data">
@@ -238,11 +264,42 @@ footer {
       </p>
     </div>
 
-    <div class="card">
-      <span class="tag">СЛЕДУЮЩИЙ ОБЪЕКТ</span>
-      <h3>Данные отсутствуют</h3>
+    <div class="card king-card">
+      <span class="tag">MCP-033</span>
+      <h3>Неизвестный король</h3>
+
+      <div class="king-symbol">♛</div>
+
+      <p class="data">
+        <b>Класс содержания:</b> MHT (MEGA HART TIER)<br>
+        <b>Статус:</b> Наблюдается<br>
+        <b>Предполагаемая природа:</b> Неизвестна
+      </p>
+
+      <p>
+        Неизвестный король — загадочное существо,
+        которое утверждает, что является богом.
+        Однако научных доказательств этому пока нет.
+      </p>
+
+      <p>
+        В обычном состоянии он доброжелателен
+        и не проявляет враждебности к исследователям.
+        Тем не менее его поведение может резко измениться.
+      </p>
+
+      <div class="king-warning">
+        <b>ОПАСНОЕ СОСТОЯНИЕ: «СУДОРОГИ СМЕРТИ»</b>
+        <p>
+          Учёные используют это название для описания
+          состояния, во время которого Неизвестный король
+          становится крайне агрессивным.
+        </p>
+      </div>
+
       <p class="subtitle">
-        Запись ещё не добавлена в архив.
+        Данные о его происхождении и настоящих возможностях
+        отсутствуют. Наблюдение продолжается.
       </p>
     </div>
 

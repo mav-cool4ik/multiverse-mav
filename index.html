@@ -4,184 +4,178 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MULTIVERSE MAV — Archive</title>
+<title>MULTIVERSE MAV</title>
 
 <style>
-* { box-sizing:border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior:smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
-  margin:0;
-  background:#090713;
-  color:#eee9ff;
-  font-family:Arial,sans-serif;
+  margin: 0;
+  background: #090713;
+  color: #eee9ff;
+  font-family: Arial, sans-serif;
 }
 
 header {
-  min-height:440px;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  padding:35px 15px;
+  min-height: 400px;
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
   background:
-    radial-gradient(ellipse at 50% 100%,#57318a88,transparent 65%),
-    radial-gradient(circle at 15% 20%,#ffffff33 1px,transparent 2px),
-    radial-gradient(circle at 80% 35%,#ffffff44 1px,transparent 2px),
-    linear-gradient(145deg,#17102c,#090713 75%);
-  border-bottom:1px solid #7652a5;
+    radial-gradient(circle at 15% 20%, #ffffff44 1px, transparent 2px),
+    radial-gradient(circle at 80% 35%, #ffffff44 1px, transparent 2px),
+    radial-gradient(circle at 50% 80%, #7044a5aa, transparent 65%),
+    linear-gradient(145deg, #17102c, #090713);
+  border-bottom: 1px solid #7652a5;
 }
 
 .logo {
-  font-size:clamp(38px,8vw,76px);
-  letter-spacing:5px;
-  color:#d8bdff;
-  text-shadow:0 0 25px #9b63ff;
-  margin:0;
+  font-size: clamp(35px, 8vw, 72px);
+  letter-spacing: 5px;
+  color: #d8bdff;
+  text-shadow: 0 0 25px #9b63ff;
+  margin: 0;
 }
 
 header p {
-  color:#b9a7d5;
-  letter-spacing:3px;
+  color: #b9a7d5;
+  letter-spacing: 3px;
 }
 
 nav {
-  position:sticky;
-  top:0;
-  z-index:10;
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:10px;
-  padding:14px;
-  background:#100c1eef;
-  border-bottom:1px solid #44315f;
-  backdrop-filter:blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 14px;
+  background: #100c1f;
+  border-bottom: 1px solid #44315f;
 }
 
 nav a {
-  color:#d8c5f4;
-  text-decoration:none;
-  padding:9px 13px;
-  border-radius:7px;
+  color: #d8c5f4;
+  text-decoration: none;
+  padding: 9px 13px;
+  border-radius: 7px;
 }
 
-nav a:hover { background:#382451; }
+nav a:hover {
+  background: #382451;
+}
 
 main {
-  max-width:1050px;
-  margin:auto;
-  padding:20px;
+  max-width: 1050px;
+  margin: auto;
+  padding: 20px;
 }
 
 section {
-  margin:45px 0;
-  padding:25px;
-  background:linear-gradient(145deg,#1b142b,#100d1b);
-  border:1px solid #44315e;
-  border-radius:15px;
-  box-shadow:0 10px 35px #0005;
+  margin: 40px 0;
+  padding: 25px;
+  background: linear-gradient(145deg, #1b142b, #100d1b);
+  border: 1px solid #44315e;
+  border-radius: 15px;
+  box-shadow: 0 10px 35px #0005;
 }
 
 h2 {
-  color:#d0aaff;
-  letter-spacing:2px;
+  color: #d0aaff;
+  letter-spacing: 2px;
 }
 
-h3 { color:#e3d1ff; }
-
-.subtitle { color:#9c8bb5; }
-
-.hero-note {
-  max-width:650px;
-  line-height:1.8;
-  color:#c7b9dc;
+h3 {
+  color: #e3d1ff;
 }
 
-.grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:15px;
-}
-
-.card {
-  background:#151021;
-  border:1px solid #554070;
-  border-radius:12px;
-  padding:18px;
-  transition:.2s;
-}
-
-.card:hover {
-  transform:translateY(-4px);
-  border-color:#b38aff;
-}
-
-.tag {
-  display:inline-block;
-  padding:5px 9px;
-  border-radius:5px;
-  background:#38264f;
-  color:#d9bcff;
-  font-size:12px;
-}
-
-.creature {
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  min-height:260px;
-  border-radius:12px;
-  overflow:hidden;
-  background:
-    radial-gradient(circle at 20% 20%,#ffffff55 1px,transparent 2px),
-    radial-gradient(circle at 80% 35%,#ffffff66 1px,transparent 2px),
-    radial-gradient(ellipse,#54317e,#17102a 70%);
-}
-
-.creature img {
-  width:100%;
-  max-width:350px;
-  max-height:350px;
-  object-fit:contain;
-  display:block;
+.subtitle {
+  color: #9c8bb5;
 }
 
 .data {
-  line-height:1.9;
-  color:#c7bdd8;
+  line-height: 1.9;
+  color: #c7bdd8;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #151021;
+  border: 1px solid #554070;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 5px;
+  background: #38264f;
+  color: #d9bcff;
+  font-size: 12px;
+}
+
+.creature {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 260px;
+  overflow: hidden;
+  border-radius: 12px;
+  background:
+    radial-gradient(circle at 20% 20%, #ffffff55 1px, transparent 2px),
+    radial-gradient(circle at 80% 35%, #ffffff66 1px, transparent 2px),
+    radial-gradient(ellipse, #54317e, #17102a 70%);
+}
+
+.creature img {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  max-height: 350px;
+  object-fit: contain;
 }
 
 .signal {
-  padding:20px;
-  border:1px dashed #8060a5;
-  border-radius:10px;
-  background:#100b1d;
+  padding: 20px;
+  border: 1px dashed #8060a5;
+  border-radius: 10px;
+  background: #100b1d;
 }
 
-.signal strong { color:#d6b3ff; }
-
 .signal audio {
-  display:block;
-  width:100%;
-  margin:20px 0;
-  border-radius:10px;
+  display: block;
+  width: 100%;
+  margin: 20px 0;
 }
 
 .secret {
-  color:#887a9c;
-  font-size:13px;
-  text-align:center;
-  padding:20px;
+  color: #887a9c;
+  font-size: 13px;
+  text-align: center;
+  padding: 20px;
 }
 
 footer {
-  text-align:center;
-  padding:35px;
-  color:#776987;
-  border-top:1px solid #352647;
+  text-align: center;
+  padding: 35px;
+  color: #776987;
+  border-top: 1px solid #352647;
 }
 </style>
 </head>
@@ -191,10 +185,7 @@ footer {
 <header>
   <h1 class="logo">MULTIVERSE MAV</h1>
   <p>UNKNOWN UNIVERSE • UNKNOWN CREATURES</p>
-  <div class="hero-note">
-    Архив неизвестных существ, измерений и событий.
-    Некоторые записи до сих пор не удалось объяснить.
-  </div>
+  <p>Архив неизвестных существ и измерений.</p>
 </header>
 
 <nav>
@@ -208,7 +199,7 @@ footer {
 <main>
 
 <section id="about">
-  <span class="tag">ОБЪЕКТ: MULTIVERSE</span>
+  <span class="tag">MULTIVERSE ARCHIVE</span>
   <h2>Добро пожаловать в архив</h2>
   <p class="data">
     MULTIVERSE MAV — база данных собственной вселенной,
@@ -294,8 +285,7 @@ footer {
       Ваш браузер не поддерживает аудио.
     </audio>
 
-    <p><strong>Перевод сообщения:</strong></p>
-
+    <p><b>Перевод сообщения:</b></p>
     <h2>«Опять люди..»</h2>
 
     <p class="subtitle">

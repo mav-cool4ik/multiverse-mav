@@ -5,262 +5,319 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MULTIVERSE MAV — Archive</title>
+
 <style>
 * { box-sizing:border-box; }
+
 html { scroll-behavior:smooth; }
+
 body {
- margin:0;
- background:#090713;
- color:#eee9ff;
- font-family:Arial,sans-serif;
+  margin:0;
+  background:#090713;
+  color:#eee9ff;
+  font-family:Arial,sans-serif;
 }
+
 header {
- min-height:440px;
- display:flex;
- flex-direction:column;
- justify-content:center;
- align-items:center;
- text-align:center;
- padding:35px 15px;
- background:
- radial-gradient(ellipse at 50% 100%,#57318a88,transparent 65%),
- radial-gradient(circle at 15% 20%,#ffffff33 1px,transparent 2px),
- radial-gradient(circle at 80% 35%,#ffffff44 1px,transparent 2px),
- linear-gradient(145deg,#17102c,#090713 75%);
- border-bottom:1px solid #7652a5;
+  min-height:440px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:35px 15px;
+  background:
+    radial-gradient(ellipse at 50% 100%,#57318a88,transparent 65%),
+    radial-gradient(circle at 15% 20%,#ffffff33 1px,transparent 2px),
+    radial-gradient(circle at 80% 35%,#ffffff44 1px,transparent 2px),
+    linear-gradient(145deg,#17102c,#090713 75%);
+  border-bottom:1px solid #7652a5;
 }
+
 .logo {
- font-size:clamp(38px,8vw,76px);
- letter-spacing:5px;
- color:#d8bdff;
- text-shadow:0 0 25px #9b63ff;
- margin:0;
+  font-size:clamp(38px,8vw,76px);
+  letter-spacing:5px;
+  color:#d8bdff;
+  text-shadow:0 0 25px #9b63ff;
+  margin:0;
 }
-header p { color:#b9a7d5; letter-spacing:3px; }
+
+header p {
+  color:#b9a7d5;
+  letter-spacing:3px;
+}
+
 nav {
- position:sticky;
- top:0;
- z-index:10;
- display:flex;
- justify-content:center;
- flex-wrap:wrap;
- gap:10px;
- padding:14px;
- background:#100c1eeF;
- border-bottom:1px solid #44315f;
- backdrop-filter:blur(10px);
+  position:sticky;
+  top:0;
+  z-index:10;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  padding:14px;
+  background:#100c1eef;
+  border-bottom:1px solid #44315f;
+  backdrop-filter:blur(10px);
 }
+
 nav a {
- color:#d8c5f4;
- text-decoration:none;
- padding:9px 13px;
- border-radius:7px;
+  color:#d8c5f4;
+  text-decoration:none;
+  padding:9px 13px;
+  border-radius:7px;
 }
+
 nav a:hover { background:#382451; }
-main { max-width:1050px; margin:auto; padding:20px; }
+
+main {
+  max-width:1050px;
+  margin:auto;
+  padding:20px;
+}
+
 section {
- margin:45px 0;
- padding:25px;
- background:linear-gradient(145deg,#1b142b,#100d1b);
- border:1px solid #44315e;
- border-radius:15px;
- box-shadow:0 10px 35px #0005;
+  margin:45px 0;
+  padding:25px;
+  background:linear-gradient(145deg,#1b142b,#100d1b);
+  border:1px solid #44315e;
+  border-radius:15px;
+  box-shadow:0 10px 35px #0005;
 }
-h2 { color:#d0aaff; letter-spacing:2px; }
+
+h2 {
+  color:#d0aaff;
+  letter-spacing:2px;
+}
+
 h3 { color:#e3d1ff; }
+
 .subtitle { color:#9c8bb5; }
+
 .hero-note {
- max-width:650px;
- line-height:1.8;
- color:#c7b9dc;
+  max-width:650px;
+  line-height:1.8;
+  color:#c7b9dc;
 }
+
 .grid {
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:15px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
 }
+
 .card {
- background:#151021;
- border:1px solid #554070;
- border-radius:12px;
- padding:18px;
- transition:.2s;
+  background:#151021;
+  border:1px solid #554070;
+  border-radius:12px;
+  padding:18px;
+  transition:.2s;
 }
+
 .card:hover {
- transform:translateY(-4px);
- border-color:#b38aff;
+  transform:translateY(-4px);
+  border-color:#b38aff;
 }
+
 .tag {
- display:inline-block;
- padding:5px 9px;
- border-radius:5px;
- background:#38264f;
- color:#d9bcff;
- font-size:12px;
+  display:inline-block;
+  padding:5px 9px;
+  border-radius:5px;
+  background:#38264f;
+  color:#d9bcff;
+  font-size:12px;
 }
+
 .creature {
- display:flex;
- justify-content:center;
- align-items:center;
- min-height:260px;
- border-radius:12px;
- background:
- radial-gradient(circle at 20% 20%,#ffffff55 1px,transparent 2px),
- radial-gradient(circle at 80% 35%,#ffffff66 1px,transparent 2px),
- radial-gradient(ellipse,#54317e,#17102a 70%);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:260px;
+  border-radius:12px;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 20% 20%,#ffffff55 1px,transparent 2px),
+    radial-gradient(circle at 80% 35%,#ffffff66 1px,transparent 2px),
+    radial-gradient(ellipse,#54317e,#17102a 70%);
 }
-.creature svg { width:190px; max-width:80%; }
-.data { line-height:1.9; color:#c7bdd8; }
+
+.creature img {
+  width:100%;
+  max-width:350px;
+  max-height:350px;
+  object-fit:contain;
+  display:block;
+}
+
+.data {
+  line-height:1.9;
+  color:#c7bdd8;
+}
+
 .signal {
- padding:20px;
- border:1px dashed #8060a5;
- border-radius:10px;
- background:#100b1d;
+  padding:20px;
+  border:1px dashed #8060a5;
+  border-radius:10px;
+  background:#100b1d;
 }
+
 .signal strong { color:#d6b3ff; }
+
+.signal audio {
+  display:block;
+  width:100%;
+  margin:20px 0;
+  border-radius:10px;
+}
+
 .secret {
- color:#887a9c;
- font-size:13px;
- text-align:center;
- padding:20px;
+  color:#887a9c;
+  font-size:13px;
+  text-align:center;
+  padding:20px;
 }
-button {
- background:#67419a;
- color:white;
- border:1px solid #a17bd1;
- border-radius:7px;
- padding:10px 16px;
- cursor:pointer;
-}
-button:hover { background:#8057b7; }
+
 footer {
- text-align:center;
- padding:35px;
- color:#776987;
- border-top:1px solid #352647;
+  text-align:center;
+  padding:35px;
+  color:#776987;
+  border-top:1px solid #352647;
 }
 </style>
 </head>
+
 <body>
 
 <header>
- <h1 class="logo">MULTIVERSE MAV</h1>
- <p>UNKNOWN UNIVERSE • UNKNOWN CREATURES</p>
- <div class="hero-note">
-  Архив неизвестных существ, измерений и событий.
-  Некоторые записи до сих пор не удалось объяснить.
- </div>
+  <h1 class="logo">MULTIVERSE MAV</h1>
+  <p>UNKNOWN UNIVERSE • UNKNOWN CREATURES</p>
+  <div class="hero-note">
+    Архив неизвестных существ, измерений и событий.
+    Некоторые записи до сих пор не удалось объяснить.
+  </div>
 </header>
 
 <nav>
- <a href="#about">Главная</a>
- <a href="#archive">Архив</a>
- <a href="#dimensions">Измерения</a>
- <a href="#signals">Сигналы</a>
- <a href="#secrets">Секреты</a>
+  <a href="#about">Главная</a>
+  <a href="#archive">Архив</a>
+  <a href="#dimensions">Измерения</a>
+  <a href="#signals">Сигналы</a>
+  <a href="#secrets">Секреты</a>
 </nav>
 
 <main>
 
 <section id="about">
- <span class="tag">ОБЪЕКТ: MULTIVERSE</span>
- <h2>Добро пожаловать в архив</h2>
- <p class="data">
-  MULTIVERSE MAV — база данных собственной вселенной,
-  в которой существуют необычные существа, загадочные
-  места и неизвестные явления.
- </p>
- <p class="subtitle">
-  Не все материалы архива доступны для просмотра.
- </p>
+  <span class="tag">ОБЪЕКТ: MULTIVERSE</span>
+  <h2>Добро пожаловать в архив</h2>
+  <p class="data">
+    MULTIVERSE MAV — база данных собственной вселенной,
+    в которой существуют необычные существа, загадочные
+    места и неизвестные явления.
+  </p>
+  <p class="subtitle">
+    Не все материалы архива доступны для просмотра.
+  </p>
 </section>
 
 <section id="archive">
- <h2>📁 АРХИВ СУЩЕСТВ</h2>
- <p class="subtitle">Зарегистрированные аномальные объекты.</p>
+  <h2>📁 АРХИВ СУЩЕСТВ</h2>
+  <p class="subtitle">Зарегистрированные аномальные объекты.</p>
 
- <div class="grid">
-  <div class="card">
-   <span class="tag">MSP-999</span>
-   <h3>Мультиматерия</h3>
-   <div class="creature">
-    <svg viewBox="0 0 200 200" role="img" aria-label="Фигура с картонной коробкой вместо головы">
-     <ellipse cx="100" cy="177" rx="55" ry="9" fill="#080611" opacity=".6"/>
-     <path d="M65 83 L135 83 L145 155 L55 155 Z" fill="#30233d" stroke="#a58ac4" stroke-width="2"/>
-     <path d="M72 25 L128 25 L137 82 L63 82 Z" fill="#b99b77" stroke="#e1c49d" stroke-width="3"/>
-     <path d="M72 25 L100 12 L128 25" fill="#d1b28b" stroke="#e1c49d" stroke-width="2"/>
-     <ellipse cx="85" cy="52" rx="6" ry="8" fill="#21152e"/>
-     <ellipse cx="115" cy="52" rx="6" ry="8" fill="#21152e"/>
-     <path d="M80 155 L75 176 L95 176 L100 155 M105 155 L110 176 L130 176 L120 155" fill="#453052"/>
-    </svg>
-   </div>
-   <p class="data">
-    <b>Класс:</b> ST (Safe Tier)<br>
-    <b>Статус:</b> Наблюдается
-   </p>
-   <p>
-    Существо может легко покинуть свою камеру,
-    но редко причиняет вред. Безопасно, если его
-    не бить и не атаковать.
-   </p>
-  </div>
+  <div class="grid">
 
-  <div class="card">
-   <span class="tag">СЛЕДУЮЩИЙ ОБЪЕКТ</span>
-   <h3>Данные отсутствуют</h3>
-   <p class="subtitle">
-    Запись ещё не добавлена в архив.
-   </p>
+    <div class="card">
+      <span class="tag">MSP-999</span>
+      <h3>Мультиматерия</h3>
+
+      <div class="creature">
+        <img src="multimateria.png"
+             alt="Мультиматерия">
+      </div>
+
+      <p class="data">
+        <b>Класс:</b> ST (Safe Tier)<br>
+        <b>Статус:</b> Наблюдается
+      </p>
+
+      <p>
+        Существо может легко покинуть свою камеру,
+        но редко причиняет вред. Безопасно, если его
+        не бить и не атаковать.
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="tag">СЛЕДУЮЩИЙ ОБЪЕКТ</span>
+      <h3>Данные отсутствуют</h3>
+      <p class="subtitle">
+        Запись ещё не добавлена в архив.
+      </p>
+    </div>
+
   </div>
- </div>
 </section>
 
 <section id="dimensions">
- <h2>🪐 ИЗМЕРЕНИЯ</h2>
- <div class="grid">
-  <div class="card">
-   <h3>Измерение №001</h3>
-   <p>Описание пока отсутствует.</p>
-   <span class="tag">НЕ ИЗУЧЕНО</span>
+  <h2>🪐 ИЗМЕРЕНИЯ</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Измерение №001</h3>
+      <p>Описание пока отсутствует.</p>
+      <span class="tag">НЕ ИЗУЧЕНО</span>
+    </div>
+
+    <div class="card">
+      <h3>Неизвестная зона</h3>
+      <p>Обнаружена неизвестная область.</p>
+      <span class="tag">ДАННЫХ МАЛО</span>
+    </div>
   </div>
-  <div class="card">
-   <h3>Неизвестная зона</h3>
-   <p>Обнаружена неизвестная область.</p>
-   <span class="tag">ДАННЫХ МАЛО</span>
-  </div>
- </div>
 </section>
 
 <section id="signals">
- <h2>📡 ПЕРЕХВАЧЕННЫЕ СИГНАЛЫ</h2>
- <div class="signal">
-  <span class="tag">SIGNAL-001</span>
-  <h3>Неизвестная аудиозапись</h3>
-  <p class="data">
-   В записи слышны шаги, после которых появляется
-   неизвестный голос. Речь удалось расшифровать.
-  </p>
-  <p><strong>Перевод сообщения:</strong></p>
-  <h2>«Опять люди..»</h2>
-  <p class="subtitle">
-   Аудиофайл пока не добавлен в архив.
-  </p>
- </div>
+  <h2>📡 ПЕРЕХВАЧЕННЫЕ СИГНАЛЫ</h2>
+
+  <div class="signal">
+    <span class="tag">SIGNAL-001</span>
+
+    <h3>Неизвестная аудиозапись</h3>
+
+    <p class="data">
+      В записи слышны шаги, после которых появляется
+      неизвестный голос. Нам удалось перевести сообщение.
+    </p>
+
+    <audio controls preload="metadata">
+      <source src="signal-001.mp3" type="audio/mpeg">
+      Ваш браузер не поддерживает аудио.
+    </audio>
+
+    <p><strong>Перевод сообщения:</strong></p>
+
+    <h2>«Опять люди..»</h2>
+
+    <p class="subtitle">
+      Запись сохранена в архиве.
+    </p>
+  </div>
 </section>
 
 <section id="secrets">
- <h2>🔒 СЕКРЕТНЫЕ МАТЕРИАЛЫ</h2>
- <div class="card">
-  <p>Некоторые документы скрыты.</p>
-  <p class="secret">ACCESS DENIED — FILE NOT FOUND</p>
- </div>
+  <h2>🔒 СЕКРЕТНЫЕ МАТЕРИАЛЫ</h2>
+
+  <div class="card">
+    <p>Некоторые документы скрыты.</p>
+    <p class="secret">ACCESS DENIED — FILE NOT FOUND</p>
+  </div>
 </section>
 
 </main>
 
 <footer>
- MULTIVERSE MAV © 2026<br>
- <span class="subtitle">THE ARCHIVE IS STILL GROWING...</span>
+  MULTIVERSE MAV © 2026<br>
+  <span class="subtitle">THE ARCHIVE IS STILL GROWING...</span>
 </footer>
 
 </body>
